@@ -1,6 +1,6 @@
 {
   "name": "dsh-asuta-projectless-chat",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "type": "module",
   "description": "Start DSH conversations outside a workspace and configure their default working directory. · 新建不绑定工作区的 DSH 对话，并配置默认工作目录。",
   "main": "index.js",
@@ -49,12 +49,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Asuta/dsh-cdx-plus.git",
+    "url": "git+https://github.com/zskm01/dsh-cdx-plus.git",
     "directory": "packages/projectless-chat"
   },
-  "homepage": "https://github.com/Asuta/dsh-cdx-plus/tree/main/packages/projectless-chat",
+  "homepage": "https://github.com/zskm01/dsh-cdx-plus/tree/main/packages/projectless-chat",
   "bugs": {
-    "url": "https://github.com/Asuta/dsh-cdx-plus/issues"
+    "url": "https://github.com/zskm01/dsh-cdx-plus/issues"
   },
   "keywords": [
     "dsh",
